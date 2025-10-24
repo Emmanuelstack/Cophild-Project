@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navber{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: olive;
+    padding: 15px;
+}
+
+.navlinks li{
+     list-style: none;
+     display: inline;
+     margin-left:  50px;
+    }
+
+.navlinks li a{
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    }
+
+.navber h2{
+    color: white;
+}
+
+.navlinks a:hover{
+    color: black;
+}
+
+.herosection img{
+    width: 400px;
+    height: 400px;
+}
+
+.herosection{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.herosection div{
+    margin-top: 100px;
+    width: 60%;
+}
+
+.welcome{
+    text-transform: capitalize;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.herosection div button{
+    border-radius: 100px;
+    background-color: olive;
+    height: 50px;
+    width: 100px;
+    border: none;
+    }
+
+    div p{
+        padding-right: 50px;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+/* media query   */
+@media only screen and (max-width:850px){
+  .navber .navlinks{
+    display: none;
+  } 
+
+.herosection{
+    flex-direction: column-reverse;
+    margin: 0;
+    margin-top: 10px;
+}
+
+.herosection img{
+    width: 100%;
+}
+
+.herosection .herobody h3{
+    color: olivedrab;
+    font-size: 30px;
+}
+
+.herosection .herobody p{
+    width: 100%;
+}
+
+.herosection .herobody{
+    margin-top: 15px;
+    margin-left: 15px;
+} 
+}
+
+
